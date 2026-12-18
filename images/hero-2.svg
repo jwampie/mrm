@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" preserveAspectRatio="xMidYMid slice">
+  <rect width="1600" height="900" fill="#0f1318"/>
+  <defs>
+    <radialGradient id="glow" cx="60%" cy="20%" r="60%">
+      <stop offset="0" stop-color="#ff6a1a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0 L0 0 0 60" fill="none" stroke="#33404d" stroke-width="1" opacity="0.4"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g opacity="0.5" stroke="#33404d" stroke-width="2" fill="none">
+    <circle cx="1250" cy="300" r="230"/>
+    <circle cx="1250" cy="300" r="150"/>
+    <circle cx="1250" cy="300" r="70"/>
+  </g>
+  <g stroke="#ff6a1a" stroke-width="6" opacity="0.25" stroke-linecap="round">
+    <path d="M-50 780 L400 780"/><path d="M-50 820 L300 820"/><path d="M-50 860 L500 860"/>
+  </g>
+  <g fill="#ff6a1a" opacity="0.9">
+    <rect x="1180" y="230" width="140" height="140" rx="10" transform="rotate(45 1250 300)" fill="none" stroke="#ff6a1a" stroke-width="4" opacity="0.4"/>
+  </g>
+</svg>

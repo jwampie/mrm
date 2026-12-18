@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#151b22"/>
+  <rect x="1" y="1" width="798" height="598" fill="none" stroke="#33404d" stroke-width="2"/>
+  <g opacity="0.08"><path d="M0 0 L120 0 L0 120 Z" fill="#ff6a1a"/><path d="M800 600 L680 600 L800 480 Z" fill="#ff6a1a"/></g>
+  <text x="30" y="52" font-family="Arial" font-size="20" font-weight="bold" letter-spacing="2" fill="#ff6a1a" opacity="0.9">OTOKAR</text>
+  <g transform="translate(390,270)" stroke="#ff6a1a" stroke-width="7" fill="none">
+  <circle r="110"/>
+  <g stroke-width="6"><path d="M0 0 Q 35 -15 70 0" transform="rotate(0)"/><path d="M0 0 Q 35 -15 70 0" transform="rotate(45)"/><path d="M0 0 Q 35 -15 70 0" transform="rotate(90)"/><path d="M0 0 Q 35 -15 70 0" transform="rotate(135)"/><path d="M0 0 Q 35 -15 70 0" transform="rotate(180)"/><path d="M0 0 Q 35 -15 70 0" transform="rotate(225)"/><path d="M0 0 Q 35 -15 70 0" transform="rotate(270)"/><path d="M0 0 Q 35 -15 70 0" transform="rotate(315)"/></g>
+  <circle r="22" fill="#ff6a1a"/>
+  <path d="M110 -20 L180 -20 L180 40 L110 40" stroke-width="6" opacity="0.8"/>
+  <path d="M-110 30 L-160 30" stroke-width="10"/></g>
+  <text x="400" y="545" text-anchor="middle" font-family="Arial" font-size="25" letter-spacing="3" fill="#6b7686">DEVİRDAİM / POMPA</text>
+</svg>

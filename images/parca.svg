@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#151b22"/>
+  <rect x="1" y="1" width="798" height="598" fill="none" stroke="#33404d" stroke-width="2"/>
+  <g opacity="0.08"><path d="M0 0 L120 0 L0 120 Z" fill="#ff6a1a"/><path d="M800 600 L680 600 L800 480 Z" fill="#ff6a1a"/></g>
+  <text x="30" y="52" font-family="Arial" font-size="20" font-weight="bold" letter-spacing="2" fill="#ff6a1a" opacity="0.9">OTOKAR</text>
+  <g transform="translate(250,160)" stroke="#ff6a1a" stroke-width="7" fill="none">
+  <path d="M40 20 L230 20 Q290 20 290 90 L290 200 Q290 240 250 240 L60 240 Q20 240 20 200 L20 70 Q20 20 40 20 Z"/>
+  <circle cx="70" cy="70" r="16"/><circle cx="240" cy="70" r="16"/>
+  <circle cx="70" cy="190" r="16"/><circle cx="240" cy="190" r="16"/>
+  <circle cx="155" cy="130" r="45"/><circle cx="155" cy="130" r="14" fill="#ff6a1a"/></g>
+  <text x="400" y="545" text-anchor="middle" font-family="Arial" font-size="25" letter-spacing="3" fill="#6b7686">OTOKAR ORİJİNAL PARÇA</text>
+</svg>
